@@ -1,0 +1,7 @@
+name = "anhdepzai-getkey-vip"
+main = "worker.js"
+compatibility_date = "2026-12-12"
+
+[[kv_namespaces]]
+binding = "KEYS"
+id = "YOUR_KV_NAMESPACE_ID"
